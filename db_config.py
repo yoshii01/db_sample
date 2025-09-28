@@ -27,7 +27,7 @@ class Message(Model):      #クラスに()がつくときは継承している�
     id = IntegerField(primary_key=True)     #Integer「整数」
     user = CharField()                      #Char 「少ない文字」
     content = TextField()                   #TextFiel 「長い文字」
-    pud_date = TimestampField(default=datetime.datetime.now)
+    pub_date = TimestampField(default=datetime.datetime.now)
                                             #Timestamp 現在時刻
     class Meta:                             #peeweeを使うときは「Meta」が必要
         database = db
